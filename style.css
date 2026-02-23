@@ -1,0 +1,112 @@
+/* General body styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e6f7ff; /* light blue background */
+    margin: 0;
+    padding: 0;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #0077cc;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffdd00;
+    text-decoration: underline;
+}
+
+/* Footer styling */
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    background-color: #0077cc;
+    color: white;
+    border-radius: 8px;
+}
+
+/* Buttons */
+button, a.button {
+    padding: 12px 25px;
+    font-size: 18px;
+    background-color: #0077cc;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+button:hover, a.button:hover {
+    background-color: #005fa3;
+}
+
+/* Input box */
+input[type="text"] {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+/* Tracking result box */
+#result div {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    border-radius: 12px;
+    padding: 20px;
+    background-color: #e6f2ff;
+    display: inline-block;
+    text-align: left;
+    max-width: 90%;
+    margin: auto;
+}
+
+/* Delivery progress animation */
+#result ul li {
+    margin-bottom: 5px;
+    transition: 0.5s;
+}
+
+#result ul li:nth-child(3) {
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% {color: #0077cc;}
+    50% {color: #005fa3;}
+    100% {color: #0077cc;}
+}
+
+/* Section background (optional) */
+section {
+    background-color: rgba(0,119,204,0.1);
+    padding: 20px;
+    border-radius: 8px;
+    margin: 20px 10px;
+}
+
+/* Watermark (optional) */
+body::after {
+    content: "Transatlantic";
+    font-size: 50px;
+    color: rgba(0,0,0,0.05);
+    position: fixed;
+    top: 40%;
+    left: 10%;
+    transform: rotate(-30deg);
+    z-index: -1;
+}

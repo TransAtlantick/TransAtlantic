@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Package - Transatlantic Delivery</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="track.html">Track</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <h1 style="text-align:center;">Track Your Package</h1>
+
+    <div style="text-align:center; margin-top:20px;">
+        <input type="text" id="trackingCode" placeholder="Enter Tracking Code" style="width:60%; max-width:300px; padding:10px;">
+        <br>
+        <button onclick="trackPackage()" style="margin-top:10px; padding:12px 25px; font-size:18px; background-color:#0077cc; color:white; border-radius:8px;">Track</button>
+    </div>
+
+    <div id="result" style="margin-top:30px; text-align:center;"></div>
+
+    <script>
+    function trackPackage() {
+        var code = document.getElementById("trackingCode").value.trim().toUpperCase();
+        var result = document.getElementById("result");
+        var today = new Date();
+        var dateString = today.toDateString();
+
+        if(code === "REV23328") {
+            result.innerHTML = `
+                <div style="background-color:#e6f2ff; padding:20px; border-radius:12px; display:inline-block; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+                    <h3>Shipment Update</h3>
+                    <p><strong>Date:</strong> ${dateString}</p>
+                    <p>
+                        Dear <strong>Ronald Evans Whisenant Jr</strong>,<br><br>
+                        Your shipment is currently <strong>In Transit</strong>.
+                    </p>
+                    <p><strong>Delivery Address:</strong><br>
+                        844 Ashton 2900, 2800 St<br>
+                        Rock Hill, SC 29730
+                    </p>
+                    <p><strong>Estimated Delivery:</strong> 8–12 Hours</p>
+                    <h4>Delivery Progress</h4>
+                    <ul style="list-style:none; padding-left:0;">
+                        <li>✅ Order Confirmed</li>
+                        <li>✅ Package Picked Up</li>
+                        <li>🔄 In Transit</li>
+                    </ul>
+                </div>
+            `;
+        } else {
+            result.innerHTML = `<p style="color:red;">Tracking number not found. Please check and try again.</p>`;
+        }
+    }
+    </script>
+
+    <!-- Footer -->
+    <footer style="text-align:center; margin-top:50px; padding:20px; background-color:#0077cc; color:white; border-radius:8px;">
+        <p>Email: TransAtlantic000@gmail.com | Phone: 5650529789</p>
+        <p>&copy; 2026 Transatlantic Delivery. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
